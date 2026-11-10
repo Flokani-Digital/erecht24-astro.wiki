@@ -1,0 +1,1 @@
+Dieses Wiki wird automatisch aus [`docs/`](https://github.com/Flokani-Digital/erecht24-astro/tree/main/docs) erzeugt. Änderungen bitte per Pull Request im Repository vornehmen; direkte Wiki-Änderungen werden überschrieben.
